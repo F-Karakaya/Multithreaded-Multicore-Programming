@@ -1,0 +1,1766 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\libnvvp"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2023.1.0\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Windows Live\\Shared"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\IncrediBuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Users\\furka\\anaconda3"
+        - "C:\\Users\\furka\\AppData\\Local\\pip\\"
+        - "C:\\Users\\furka\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\furka\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\furka\\.dotnet\\tools"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      .NET Framework i├ğin MSBuild s├╝r├╝m 18.0.5+e22287bf1
+      Olu┼şturma ba┼şlat─▒ld─▒: 11.01.2026 21:04:16.
+      
+      1 d├╝─ş├╝m├╝nde "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\4.2.1\\CompilerIdC\\CompilerIdC.vcxproj" projesi (varsay─▒lan hedefler).
+      PrepareForBuild:
+        "Debug\\" dizini olu┼şturuluyor.
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        "Debug\\CompilerIdC.tlog\\" dizini olu┼şturuluyor.
+      InitializeBuildStatus:
+        "AlwaysCreate" belirtildi─şi i├ğin "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+        "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\4.2.1\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+        "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate" ├Â─şesine eri┼şiliyor.
+      "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\4.2.1\\CompilerIdC\\CompilerIdC.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+      
+      Olu┼şturma ba┼şar─▒l─▒ oldu.
+          0 Uyar─▒
+          0 Hata
+      
+      Ge├ğen S├╝re 00:00:01.42
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/4.2.1/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Windows Live/Shared/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/IncrediBuild/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/furka/anaconda3/"
+      - "C:/Users/furka/AppData/Local/pip/"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Users/furka/.dotnet/tools/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\libnvvp"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2023.1.0\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Windows Live\\Shared"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\IncrediBuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Users\\furka\\anaconda3"
+        - "C:\\Users\\furka\\AppData\\Local\\pip\\"
+        - "C:\\Users\\furka\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\furka\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\furka\\.dotnet\\tools"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Windows Live/Shared/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/IncrediBuild/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/furka/anaconda3/"
+      - "C:/Users/furka/AppData/Local/pip/"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Users/furka/.dotnet/tools/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/lld-link.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/lld-link.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/lld-link"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/lld-link.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/lld-link.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/Intel/WiFi/bin/lld-link.com"
+      - "C:/Program Files/Intel/WiFi/bin/lld-link.exe"
+      - "C:/Program Files/Intel/WiFi/bin/lld-link"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/lld-link.com"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/lld-link.exe"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/lld-link.com"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/lld-link.exe"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/lld-link"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/lld-link.com"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/lld-link.exe"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/lld-link"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link.com"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link.exe"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files (x86)/Windows Live/Shared/lld-link.com"
+      - "C:/Program Files (x86)/Windows Live/Shared/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Live/Shared/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/lld-link.com"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/lld-link.exe"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files (x86)/IncrediBuild/lld-link.com"
+      - "C:/Program Files (x86)/IncrediBuild/lld-link.exe"
+      - "C:/Program Files (x86)/IncrediBuild/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/lld-link.com"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/lld-link"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/lld-link.com"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/lld-link"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/furka/anaconda3/lld-link.com"
+      - "C:/Users/furka/anaconda3/lld-link.exe"
+      - "C:/Users/furka/anaconda3/lld-link"
+      - "C:/Users/furka/AppData/Local/pip/lld-link.com"
+      - "C:/Users/furka/AppData/Local/pip/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/pip/lld-link"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/lld-link.com"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/lld-link"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/lld-link.com"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/lld-link"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/lld-link.com"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/lld-link"
+      - "C:/Users/furka/.dotnet/tools/lld-link.com"
+      - "C:/Users/furka/.dotnet/tools/lld-link.exe"
+      - "C:/Users/furka/.dotnet/tools/lld-link"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\libnvvp"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2023.1.0\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Windows Live\\Shared"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\IncrediBuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Users\\furka\\anaconda3"
+        - "C:\\Users\\furka\\AppData\\Local\\pip\\"
+        - "C:\\Users\\furka\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\furka\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\furka\\.dotnet\\tools"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Windows Live/Shared/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/IncrediBuild/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/furka/anaconda3/"
+      - "C:/Users/furka/AppData/Local/pip/"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Users/furka/.dotnet/tools/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\libnvvp"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2023.1.0\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Windows Live\\Shared"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\IncrediBuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Users\\furka\\anaconda3"
+        - "C:\\Users\\furka\\AppData\\Local\\pip\\"
+        - "C:\\Users\\furka\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\furka\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\furka\\.dotnet\\tools"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Windows Live/Shared/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/IncrediBuild/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/furka/anaconda3/"
+      - "C:/Users/furka/AppData/Local/pip/"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Users/furka/.dotnet/tools/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/mt"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/mt"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mt"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/mt.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/mt.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/mt"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/mt.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/mt.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files/Intel/WiFi/bin/mt.com"
+      - "C:/Program Files/Intel/WiFi/bin/mt.exe"
+      - "C:/Program Files/Intel/WiFi/bin/mt"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/mt.com"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/mt.exe"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/mt.com"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/mt.exe"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/mt"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/mt.com"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/mt.exe"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/mt"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/mt"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/mt.com"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/mt.exe"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files (x86)/Windows Live/Shared/mt.com"
+      - "C:/Program Files (x86)/Windows Live/Shared/mt.exe"
+      - "C:/Program Files (x86)/Windows Live/Shared/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/mt.com"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/mt.exe"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/mt"
+      - "C:/Program Files/CMake/bin/mt.com"
+      - "C:/Program Files/CMake/bin/mt.exe"
+      - "C:/Program Files/CMake/bin/mt"
+      - "C:/Program Files (x86)/IncrediBuild/mt.com"
+      - "C:/Program Files (x86)/IncrediBuild/mt.exe"
+      - "C:/Program Files (x86)/IncrediBuild/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/mt.com"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/mt.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/mt"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/mt.com"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/mt.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/mt"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/furka/anaconda3/mt.com"
+      - "C:/Users/furka/anaconda3/mt.exe"
+      - "C:/Users/furka/anaconda3/mt"
+      - "C:/Users/furka/AppData/Local/pip/mt.com"
+      - "C:/Users/furka/AppData/Local/pip/mt.exe"
+      - "C:/Users/furka/AppData/Local/pip/mt"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/mt.com"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/mt.exe"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/mt"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/mt.com"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/mt.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/mt"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/mt.com"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/mt.exe"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/mt"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/mt.com"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/mt.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/mt"
+      - "C:/Users/furka/.dotnet/tools/mt.com"
+      - "C:/Users/furka/.dotnet/tools/mt.exe"
+      - "C:/Users/furka/.dotnet/tools/mt"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\libnvvp"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2023.1.0\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Windows Live\\Shared"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\IncrediBuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Users\\furka\\anaconda3"
+        - "C:\\Users\\furka\\AppData\\Local\\pip\\"
+        - "C:\\Users\\furka\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\furka\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\furka\\.dotnet\\tools"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Windows Live/Shared/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/IncrediBuild/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/furka/anaconda3/"
+      - "C:/Users/furka/AppData/Local/pip/"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Users/furka/.dotnet/tools/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\libnvvp"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2023.1.0\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Windows Live\\Shared"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\IncrediBuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Users\\furka\\anaconda3"
+        - "C:\\Users\\furka\\AppData\\Local\\pip\\"
+        - "C:\\Users\\furka\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\furka\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\furka\\.dotnet\\tools"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\libnvvp"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2023.1.0\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Windows Live\\Shared"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\IncrediBuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Users\\furka\\anaconda3"
+        - "C:\\Users\\furka\\AppData\\Local\\pip\\"
+        - "C:\\Users\\furka\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\furka\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\furka\\.dotnet\\tools"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      .NET Framework i├ğin MSBuild s├╝r├╝m 18.0.5+e22287bf1
+      Olu┼şturma ba┼şlat─▒ld─▒: 11.01.2026 21:04:18.
+      
+      1 d├╝─ş├╝m├╝nde "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\4.2.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" projesi (varsay─▒lan hedefler).
+      PrepareForBuild:
+        "Debug\\" dizini olu┼şturuluyor.
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        "Debug\\CompilerIdCXX.tlog\\" dizini olu┼şturuluyor.
+      InitializeBuildStatus:
+        "AlwaysCreate" belirtildi─şi i├ğin "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+        "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\4.2.1\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+        "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate" ├Â─şesine eri┼şiliyor.
+      "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\4.2.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+      
+      Olu┼şturma ba┼şar─▒l─▒ oldu.
+          0 Uyar─▒
+          0 Hata
+      
+      Ge├ğen S├╝re 00:00:01.10
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/4.2.1/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Windows Live/Shared/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/IncrediBuild/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/furka/anaconda3/"
+      - "C:/Users/furka/AppData/Local/pip/"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Users/furka/.dotnet/tools/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/lld-link"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/lld-link.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/lld-link.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/lld-link"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/lld-link.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/lld-link.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/Intel/WiFi/bin/lld-link.com"
+      - "C:/Program Files/Intel/WiFi/bin/lld-link.exe"
+      - "C:/Program Files/Intel/WiFi/bin/lld-link"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/lld-link.com"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/lld-link.exe"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/lld-link.com"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/lld-link.exe"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/lld-link"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/lld-link.com"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/lld-link.exe"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/lld-link"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link.com"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link.exe"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files (x86)/Windows Live/Shared/lld-link.com"
+      - "C:/Program Files (x86)/Windows Live/Shared/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Live/Shared/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/lld-link.com"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/lld-link.exe"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files (x86)/IncrediBuild/lld-link.com"
+      - "C:/Program Files (x86)/IncrediBuild/lld-link.exe"
+      - "C:/Program Files (x86)/IncrediBuild/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/lld-link.com"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/lld-link"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/lld-link.com"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/lld-link"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/furka/anaconda3/lld-link.com"
+      - "C:/Users/furka/anaconda3/lld-link.exe"
+      - "C:/Users/furka/anaconda3/lld-link"
+      - "C:/Users/furka/AppData/Local/pip/lld-link.com"
+      - "C:/Users/furka/AppData/Local/pip/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/pip/lld-link"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/lld-link.com"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/lld-link"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/lld-link.com"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/lld-link"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/lld-link.com"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/lld-link.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/lld-link"
+      - "C:/Users/furka/.dotnet/tools/lld-link.com"
+      - "C:/Users/furka/.dotnet/tools/lld-link.exe"
+      - "C:/Users/furka/.dotnet/tools/lld-link"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\libnvvp"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2023.1.0\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Windows Live\\Shared"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\IncrediBuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Users\\furka\\anaconda3"
+        - "C:\\Users\\furka\\AppData\\Local\\pip\\"
+        - "C:\\Users\\furka\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\furka\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\furka\\.dotnet\\tools"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:580 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:553 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Windows Live/Shared/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files (x86)/IncrediBuild/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/furka/anaconda3/"
+      - "C:/Users/furka/AppData/Local/pip/"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Users/furka/.dotnet/tools/"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/MulticoreShowcase/bin/"
+      - "C:/Program Files (x86)/MulticoreShowcase/sbin/"
+      - "C:/Program Files (x86)/MulticoreShowcase/"
+    searched_directories:
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/rc"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/rc"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/rc.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/rc.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/rc"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/rc.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/rc.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/libnvvp/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files/Intel/WiFi/bin/rc.com"
+      - "C:/Program Files/Intel/WiFi/bin/rc.exe"
+      - "C:/Program Files/Intel/WiFi/bin/rc"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/rc.com"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/rc.exe"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA NvDLISR/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/rc.com"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/rc.exe"
+      - "C:/Program Files (x86)/Intel/Intel(R) Management Engine Components/DAL/rc"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/rc.com"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/rc.exe"
+      - "C:/Program Files/Intel/Intel(R) Management Engine Components/DAL/rc"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2023.1.0/rc"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/rc.com"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/rc.exe"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files (x86)/Windows Live/Shared/rc.com"
+      - "C:/Program Files (x86)/Windows Live/Shared/rc.exe"
+      - "C:/Program Files (x86)/Windows Live/Shared/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/rc.com"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/rc.exe"
+      - "C:/Program Files/Blender Foundation/Blender 3.2/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files (x86)/IncrediBuild/rc.com"
+      - "C:/Program Files (x86)/IncrediBuild/rc.exe"
+      - "C:/Program Files (x86)/IncrediBuild/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/rc.com"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/rc.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/Scripts/rc"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/rc.com"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/rc.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Python/Python311/rc"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/furka/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/furka/anaconda3/rc.com"
+      - "C:/Users/furka/anaconda3/rc.exe"
+      - "C:/Users/furka/anaconda3/rc"
+      - "C:/Users/furka/AppData/Local/pip/rc.com"
+      - "C:/Users/furka/AppData/Local/pip/rc.exe"
+      - "C:/Users/furka/AppData/Local/pip/rc"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/rc.com"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/rc.exe"
+      - "C:/Users/furka/AppData/Local/JetBrains/Toolbox/scripts/rc"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/rc.com"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/rc.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Microsoft VS Code/bin/rc"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/rc.com"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/rc.exe"
+      - "C:/Users/furka/AppData/Local/GitHubDesktop/bin/rc"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/rc.com"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/rc.exe"
+      - "C:/Users/furka/AppData/Local/Programs/Antigravity/bin/rc"
+      - "C:/Users/furka/.dotnet/tools/rc.com"
+      - "C:/Users/furka/.dotnet/tools/rc.exe"
+      - "C:/Users/furka/.dotnet/tools/rc"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/rc.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/rc.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/CMake/sbin/rc.com"
+      - "C:/Program Files/CMake/sbin/rc.exe"
+      - "C:/Program Files/CMake/sbin/rc"
+      - "C:/Program Files/CMake/rc.com"
+      - "C:/Program Files/CMake/rc.exe"
+      - "C:/Program Files/CMake/rc"
+      - "C:/Program Files (x86)/MulticoreShowcase/bin/rc.com"
+      - "C:/Program Files (x86)/MulticoreShowcase/bin/rc.exe"
+      - "C:/Program Files (x86)/MulticoreShowcase/bin/rc"
+      - "C:/Program Files (x86)/MulticoreShowcase/sbin/rc.com"
+      - "C:/Program Files (x86)/MulticoreShowcase/sbin/rc.exe"
+      - "C:/Program Files (x86)/MulticoreShowcase/sbin/rc"
+      - "C:/Program Files (x86)/MulticoreShowcase/rc.com"
+      - "C:/Program Files (x86)/MulticoreShowcase/rc.exe"
+      - "C:/Program Files (x86)/MulticoreShowcase/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.1\\libnvvp"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files (x86)\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\Intel\\Intel(R) Management Engine Components\\DAL"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2023.1.0\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Windows Live\\Shared"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files (x86)\\IncrediBuild"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Users\\furka\\anaconda3"
+        - "C:\\Users\\furka\\AppData\\Local\\pip\\"
+        - "C:\\Users\\furka\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\furka\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Program Files\\Blender Foundation\\Blender 3.2\\"
+        - "C:\\Users\\furka\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\furka\\.dotnet\\tools"
+        - "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/MulticoreShowcase"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/MulticoreShowcase"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-k1n7f8"
+      binary: "C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-k1n7f8"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-k1n7f8'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f48be.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 18.0.5+e22287bf1
+        Olu┼şturma ba┼şlat─▒ld─▒: 11.01.2026 21:04:20.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k1n7f8\\cmTC_f48be.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k1n7f8\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_f48be.dir\\Debug\\cmTC_f48be.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_f48be.dir\\Debug\\cmTC_f48be.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_f48be.dir\\Debug\\cmTC_f48be.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_f48be.dir\\Debug\\\\" /Fd"cmTC_f48be.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.50.35721
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_f48be.dir\\Debug\\\\" /Fd"cmTC_f48be.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k1n7f8\\Debug\\cmTC_f48be.exe" /INCREMENTAL /ILK:"cmTC_f48be.dir\\Debug\\cmTC_f48be.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-k1n7f8/Debug/cmTC_f48be.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-k1n7f8/Debug/cmTC_f48be.lib" /MACHINE:X64  /machine:x64 cmTC_f48be.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_f48be.vcxproj -> C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k1n7f8\\Debug\\cmTC_f48be.exe
+        FinalizeBuildStatus:
+          "cmTC_f48be.dir\\Debug\\cmTC_f48be.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+          "cmTC_f48be.dir\\Debug\\cmTC_f48be.tlog\\cmTC_f48be.lastbuildstate" ├Â─şesine eri┼şiliyor.
+        "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-k1n7f8\\cmTC_f48be.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+        
+        Olu┼şturma ba┼şar─▒l─▒ oldu.
+            0 Uyar─▒
+            0 Hata
+        
+        Ge├ğen S├╝re 00:00:00.91
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.50.35721.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-tnegja"
+      binary: "C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-tnegja"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-tnegja'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_70363.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 18.0.5+e22287bf1
+        Olu┼şturma ba┼şlat─▒ld─▒: 11.01.2026 21:04:22.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tnegja\\cmTC_70363.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tnegja\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_70363.dir\\Debug\\cmTC_70363.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_70363.dir\\Debug\\cmTC_70363.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_70363.dir\\Debug\\cmTC_70363.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_70363.dir\\Debug\\\\" /Fd"cmTC_70363.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.50.35721
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_70363.dir\\Debug\\\\" /Fd"cmTC_70363.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tnegja\\Debug\\cmTC_70363.exe" /INCREMENTAL /ILK:"cmTC_70363.dir\\Debug\\cmTC_70363.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-tnegja/Debug/cmTC_70363.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-tnegja/Debug/cmTC_70363.lib" /MACHINE:X64  /machine:x64 cmTC_70363.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_70363.vcxproj -> C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tnegja\\Debug\\cmTC_70363.exe
+        FinalizeBuildStatus:
+          "cmTC_70363.dir\\Debug\\cmTC_70363.tlog\\unsuccessfulbuild" dosyas─▒ siliniyor.
+          "cmTC_70363.dir\\Debug\\cmTC_70363.tlog\\cmTC_70363.lastbuildstate" ├Â─şesine eri┼şiliyor.
+        "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-tnegja\\cmTC_70363.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler).
+        
+        Olu┼şturma ba┼şar─▒l─▒ oldu.
+            0 Uyar─▒
+            0 Hata
+        
+        Ge├ğen S├╝re 00:00:00.89
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.50.35717/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.50.35721.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "CMakeLists.txt:17 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-1mvh8p"
+      binary: "C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-1mvh8p"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-1mvh8p'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_28d46.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 18.0.5+e22287bf1
+        Olu┼şturma ba┼şlat─▒ld─▒: 11.01.2026 21:04:24.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1mvh8p\\cmTC_28d46.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1mvh8p\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_28d46.dir\\Debug\\cmTC_28d46.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_28d46.dir\\Debug\\cmTC_28d46.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_28d46.dir\\Debug\\cmTC_28d46.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_28d46.dir\\Debug\\\\" /Fd"cmTC_28d46.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1mvh8p\\src.c"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.50.35721
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_28d46.dir\\Debug\\\\" /Fd"cmTC_28d46.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1mvh8p\\src.c"
+          src.c
+        C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1mvh8p\\src.c(1,10): error C1083: i├ğerme dosyas─▒ a├ğ─▒lam─▒yor: 'pthread.h': No such file or directory [C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1mvh8p\\cmTC_28d46.vcxproj]
+        "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1mvh8p\\cmTC_28d46.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler) -- BA┼ŞARISIZ OLDU.
+        
+        Olu┼şturma BA┼ŞARISIZ OLDU.
+        
+        "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1mvh8p\\cmTC_28d46.vcxproj" (varsay─▒lan hedef) (1) ->
+        (ClCompile hedefi) -> 
+          C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1mvh8p\\src.c(1,10): error C1083: i├ğerme dosyas─▒ a├ğ─▒lam─▒yor: 'pthread.h': No such file or directory [C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1mvh8p\\cmTC_28d46.vcxproj]
+        
+            0 Uyar─▒
+            1 Hata
+        
+        Ge├ğen S├╝re 00:00:00.59
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "CMakeLists.txt:17 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-bhaemq"
+      binary: "C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-bhaemq"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-bhaemq'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_a2706.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 18.0.5+e22287bf1
+        Olu┼şturma ba┼şlat─▒ld─▒: 11.01.2026 21:04:25.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bhaemq\\cmTC_a2706.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bhaemq\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_a2706.dir\\Debug\\cmTC_a2706.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_a2706.dir\\Debug\\cmTC_a2706.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_a2706.dir\\Debug\\cmTC_a2706.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_a2706.dir\\Debug\\\\" /Fd"cmTC_a2706.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bhaemq\\CheckFunctionExists.c"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.50.35721
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_a2706.dir\\Debug\\\\" /Fd"cmTC_a2706.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bhaemq\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bhaemq\\Debug\\cmTC_a2706.exe" /INCREMENTAL /ILK:"cmTC_a2706.dir\\Debug\\cmTC_a2706.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-bhaemq/Debug/cmTC_a2706.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-bhaemq/Debug/cmTC_a2706.lib" /MACHINE:X64  /machine:x64 cmTC_a2706.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: 'pthreads.lib' dosyas─▒ a├ğ─▒lam─▒yor [C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bhaemq\\cmTC_a2706.vcxproj]
+        "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bhaemq\\cmTC_a2706.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler) -- BA┼ŞARISIZ OLDU.
+        
+        Olu┼şturma BA┼ŞARISIZ OLDU.
+        
+        "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bhaemq\\cmTC_a2706.vcxproj" (varsay─▒lan hedef) (1) ->
+        (Link hedefi) -> 
+          LINK : fatal error LNK1104: 'pthreads.lib' dosyas─▒ a├ğ─▒lam─▒yor [C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-bhaemq\\cmTC_a2706.vcxproj]
+        
+            0 Uyar─▒
+            1 Hata
+        
+        Ge├ğen S├╝re 00:00:00.75
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.2/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "CMakeLists.txt:17 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-9ydkz6"
+      binary: "C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-9ydkz6"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-9ydkz6'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_011af.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        .NET Framework i├ğin MSBuild s├╝r├╝m 18.0.5+e22287bf1
+        Olu┼şturma ba┼şlat─▒ld─▒: 11.01.2026 21:04:26.
+        
+        1 d├╝─ş├╝m├╝nde "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9ydkz6\\cmTC_011af.vcxproj" projesi (varsay─▒lan hedefler).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9ydkz6\\Debug\\" dizini olu┼şturuluyor.
+          "cmTC_011af.dir\\Debug\\cmTC_011af.tlog\\" dizini olu┼şturuluyor.
+        InitializeBuildStatus:
+          "AlwaysCreate" belirtildi─şi i├ğin "cmTC_011af.dir\\Debug\\cmTC_011af.tlog\\unsuccessfulbuild" olu┼şturuluyor.
+          "cmTC_011af.dir\\Debug\\cmTC_011af.tlog\\unsuccessfulbuild" ├Â─şesine eri┼şiliyor.
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_011af.dir\\Debug\\\\" /Fd"cmTC_011af.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9ydkz6\\CheckFunctionExists.c"
+          x64 i├ğin Microsoft (R) C/C++ ─░yile┼ştirmeli Derleyicisi S├╝r├╝m 19.50.35721
+          Telif Hakk─▒ (C) Microsoft Corporation. T├╝m haklar─▒ sakl─▒d─▒r.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_011af.dir\\Debug\\\\" /Fd"cmTC_011af.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9ydkz6\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.50.35717\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9ydkz6\\Debug\\cmTC_011af.exe" /INCREMENTAL /ILK:"cmTC_011af.dir\\Debug\\cmTC_011af.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-9ydkz6/Debug/cmTC_011af.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/CMakeScratch/TryCompile-9ydkz6/Debug/cmTC_011af.lib" /MACHINE:X64  /machine:x64 cmTC_011af.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: 'pthread.lib' dosyas─▒ a├ğ─▒lam─▒yor [C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9ydkz6\\cmTC_011af.vcxproj]
+        "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9ydkz6\\cmTC_011af.vcxproj" Projesini Olu┼şturma ─░┼şlemi Tamamland─▒ (varsay─▒lan hedefler) -- BA┼ŞARISIZ OLDU.
+        
+        Olu┼şturma BA┼ŞARISIZ OLDU.
+        
+        "C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9ydkz6\\cmTC_011af.vcxproj" (varsay─▒lan hedef) (1) ->
+        (Link hedefi) -> 
+          LINK : fatal error LNK1104: 'pthread.lib' dosyas─▒ a├ğ─▒lam─▒yor [C:\\ProjectCodes\\Multithreaded-Multicore-Programming\\build\\CMakeFiles\\CMakeScratch\\TryCompile-9ydkz6\\cmTC_011af.vcxproj]
+        
+            0 Uyar─▒
+            1 Hata
+        
+        Ge├ğen S├╝re 00:00:00.74
+        
+      exitCode: 1
+...

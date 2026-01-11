@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/ProjectCodes/Multithreaded-Multicore-Programming/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

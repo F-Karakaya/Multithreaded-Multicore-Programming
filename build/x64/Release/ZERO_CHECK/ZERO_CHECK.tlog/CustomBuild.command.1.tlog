@@ -1,0 +1,10 @@
+^C:\PROJECTCODES\MULTITHREADED-MULTICORE-PROGRAMMING\BUILD\CMAKEFILES\94EBE8384A6A5CFB11247B31D88A4158\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/ProjectCodes/Multithreaded-Multicore-Programming -BC:/ProjectCodes/Multithreaded-Multicore-Programming/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/ProjectCodes/Multithreaded-Multicore-Programming/build/MulticoreShowcase.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

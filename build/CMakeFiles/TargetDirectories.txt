@@ -1,0 +1,6 @@
+C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/thread_pool.dir
+C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/realtime_pipeline.dir
+C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/pool_test.dir
+C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/test_thread_pool.dir
+C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/ALL_BUILD.dir
+C:/ProjectCodes/Multithreaded-Multicore-Programming/build/CMakeFiles/ZERO_CHECK.dir
